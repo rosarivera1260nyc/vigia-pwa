@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0B0E14"/>
+      <stop offset="100%" style="stop-color:#111520"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FBBF24"/>
+      <stop offset="100%" style="stop-color:#F87171"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="610" width="1200" height="20" fill="url(#accent)"/>
+  <!-- Icon -->
+  <circle cx="600" cy="240" r="70" fill="none" stroke="url(#accent)" stroke-width="6"/>
+  <circle cx="600" cy="240" r="24" fill="url(#accent)"/>
+  <!-- Title -->
+  <text x="600" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="72" font-weight="800" fill="#F1F5F9" letter-spacing="-2">VIGÍA</text>
+  <!-- Subtitle -->
+  <text x="600" y="430" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" fill="#94A3B8">Community Awareness Tool</text>
+  <!-- Tagline -->
+  <text x="600" y="480" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" fill="#64748B">Anonymous · Private · Resilient</text>
+  <!-- Spanish -->
+  <text x="600" y="520" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#FBBF24">Anónimo · Privado · Resistente</text>
+</svg>
